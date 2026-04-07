@@ -93,5 +93,17 @@ Managed using **Context API**:
   - Role state
   - Filters and updates
 
+## 📦 Getting Started
 
+### 1. Clone the repository
+```bash
+git clone https://github.com/priyacha123/ZorvynDash.git
+cd ZorvynDash
+npm install
+# or
+bun install
+npm run dev
+# or
+bun dev
+```
 

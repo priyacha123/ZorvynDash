@@ -4,10 +4,10 @@ A modern, responsive **Finance Dashboard UI** built with React and TypeScript to
 
 
 ## 🚀 Live Demo
-🔗 https://your-live-link.com  
+🔗 zorvyn-dash-three.vercel.app
 
 ## 📂 Repository
-🔗 https://github.com/your-username/finance-dashboard  
+🔗 https://github.com/priyacha123/ZorvynDash
 
 
 ## ✨ Overview

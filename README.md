@@ -1,16 +1,16 @@
-# 💰 ZorvynDash
+# ZorvynDash
 
 A modern, responsive **Finance Dashboard UI** built with React and TypeScript to help users track transactions, visualize spending, and gain financial insights.
 
 
-## 🚀 Live Demo
+## Live Demo
 🔗 zorvyn-dash-three.vercel.app
 
-## 📂 Repository
+## Repository
 🔗 https://github.com/priyacha123/ZorvynDash
 
 
-## ✨ Overview
+## Overview
 
 This project is a frontend-focused finance dashboard designed with a strong emphasis on:
 
@@ -24,8 +24,7 @@ It simulates a real-world finance tracking system with role-based UI and interac
 ![alt text](image.png)
 
 
-## 🛠️ Tech Stack
-
+## Tech Stac
 - **Frontend:** React + TypeScript (Vite)
 - **Styling:** Tailwind CSS
 - **State Management:** Context API
@@ -33,9 +32,9 @@ It simulates a real-world finance tracking system with role-based UI and interac
 - **Testing:** Playwright + Vitest
 
 
-## 📊 Features
+##Features
 
-### 🧾 Dashboard Overview
+### Dashboard Overview
 - Summary cards showing:
   - Total Balance
   - Income
@@ -46,7 +45,7 @@ It simulates a real-world finance tracking system with role-based UI and interac
 ![alt text](image-1.png)
 
 
-### 💳 Transactions
+### Transactions
 - Full transactions table with:
   - Date
   - Amount
@@ -67,7 +66,7 @@ It simulates a real-world finance tracking system with role-based UI and interac
 - Dynamic UI updates using global state
 
 
-### 👥 Role-Based UI (Simulated)
+### Role-Based UI (Simulated)
 - **Viewer**
   - Can only view data  
 - **Admin**
@@ -76,7 +75,7 @@ It simulates a real-world finance tracking system with role-based UI and interac
 Switch roles using UI controls to simulate behavior.
 
 
-### 📈 Insights Section
+### Insights Section
 - Highest spending category  
 - Monthly comparisons  
 - Financial behavior insights 
@@ -84,7 +83,7 @@ Switch roles using UI controls to simulate behavior.
 ![alt text](image-3.png)
 
 
-## ⚙️ State Management
+## State Management
 
 Managed using **Context API**:
 
@@ -93,7 +92,7 @@ Managed using **Context API**:
   - Role state
   - Filters and updates
 
-## 📦 Getting Started
+## Getting Started
 
 ### 1. Clone the repository
 ```bash
